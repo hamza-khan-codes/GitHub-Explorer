@@ -1,15 +1,22 @@
 
 const ROUTES = {
-    HOME: "/",
+  HOME: "/",
+  EXPLORE: "/explore",
+  DEVELOPERS: "/explore/developers",
+  REPOSITORIES: "/explore/repositories",
+  TRENDING: "/trending",
 
-    PROFILE: (username) => `/profile/${username}`,
+  REPOSITORY_DETAILS: "/repos/:owner/:repo",
+  DEVELOPER_PROFILE: "/users/:username",
 
-    REPOSITORIES: (username) => `/profile/${username}/repos`,
+  TOPICS: "/topics",
+  COLLECTIONS: "/collections",
+  SAVED: "/saved",
+  SEARCH: "/search",
 
-    REPOSITORY_DETAILS: (owner, repo) =>
-        `/repo/${owner}/${repo}`,
-
-    NOT_FOUND: "*",
+  SETTINGS: "/settings",
+  // USERPROFILE:(userId)=> `/user/:${userId}`
+  USERPROFILE:`/user/:userId`
 };
 
 export default ROUTES;
